@@ -4,6 +4,8 @@ A personal, browser-based CATTI Level 2 translation practice platform: AI-genera
 
 ![CATTI Practice Platform](docs/preview.png)
 
+**Author:** [Yanfeng Qian · github.com/erwinqyf](https://github.com/erwinqyf)
+
 **Deployment:** self-hosted since May 2026. <!-- Add the public live demo URL here when available -->
 
 > Personal project. API keys are not included in this repository; bring your own key in the settings panel.
